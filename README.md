@@ -107,7 +107,7 @@ Outside engineering? I love anime, obviously. :>
 
 **作って、壊して、また作る。**
 
-*Build. Break. Understand. Rebuild.*
+*Build. Break. Understand.*
 
 <br>
 
