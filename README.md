@@ -5,7 +5,7 @@
 <img src="./assets/divider.svg" width="100%" alt="Section divider" />
 
 **RAARARARARAAAAAH!!!** · **IT'S ME AKEII** ·
-**Founder & CTO @ ALZA** · **Full-Stack Engineer**
+**Founder & CTO @ ALZA.Net IT Solutions** · **Full-Stack Engineer**
 
 <sub>創設者・最高技術責任者 ｜ フルスタックエンジニア ｜ ものづくりが好き。</sub>
 
@@ -29,9 +29,9 @@
 
 <br>
 
-こんにちは、azinamouto です。
+こんにちは、Aj Rienze です。
 
-I'm a **full-stack developer and Founder & CTO of ALZA**, a technology venture focused on developing practical digital solutions.
+I'm a **full-stack developer and Founder & CTO of ALZA.Net IT Solutions **, a technology venture focused on developing practical digital solutions.
 
 I've been coding for around **six years**, exploring different technologies, architectures, and ways to turn ideas into functional software.
 
