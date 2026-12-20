@@ -129,7 +129,7 @@ Always exploring. Occasionally overengineering. Never satisfied with yesterday's
       Applied AI experiments and engineering prototypes. Exploring what comes next.
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/azinamouto/TAGAD-FOUNDATION">TAGAD Foundation</a></h3>
+      <h3><a href="https://github.com/azinamouto/TAGAD-FOUNDATION">uhhhh not this</a></h3>
       <sub>INFORMATION SYSTEMS</sub>
       <br><br>
       Information systems and application development with a focus on real-world problems.
